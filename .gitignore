@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+venv311/
+env/
+ENV/
+
+# Environment files and secrets
+.env
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
